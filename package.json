@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "dependencies": {
+    "playwright-core": "^1.66.0",
+    "serve-handler": "^6.1.8"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Grove - Spot the Difference</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="hud">
+      <div class="hud-item">Level: <span id="hud-level" class="hud-value">1/3</span></div>
+      <div class="hud-item">Remaining: <span id="hud-remaining" class="hud-value">7</span></div>
+      <div class="hud-item">Score: <span id="hud-score" class="hud-value">0</span></div>
+      <div class="hud-item">Time: <span id="hud-timer" class="hud-value">180</span>s</div>
+      <button id="btn-hint" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.9rem; margin: 0;">Hint</button>
+    </div>
+
+    <canvas id="gameCanvas" width="1280" height="800"></canvas>
+
+    <!-- Title Screen -->
+    <div id="screen-title" class="screen-overlay">
+      <h1>Glow Grove</h1>
+      <p>Explore the magical bioluminescent forest, spot the 7 subtle differences between the two panels before time runs out!</p>
+      <button id="btn-start" class="btn">Start Journey</button>
+      <div style="margin-top: 1.5rem; color: #8b949e; font-size: 0.95rem;">
+        Controls: Mouse click to find differences • Arrow keys / Enter to navigate & select
+      </div>
+    </div>
+
+    <!-- Level Complete / Victory Screen -->
+    <div id="screen-gameover" class="screen-overlay hidden">
+      <h1 id="gameover-title">Level Complete!</h1>
+      <p id="gameover-desc">You found all the differences in the glowing grove!</p>
+      <div id="final-stats" style="margin-bottom: 1.5rem; font-size: 1.2rem; color: #c9d1d9;"></div>
+      <button id="btn-next" class="btn">Next Level</button>
+      <button id="btn-restart" class="btn btn-secondary" style="display:none;">Play Again</button>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
